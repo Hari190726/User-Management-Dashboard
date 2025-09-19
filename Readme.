@@ -1,0 +1,138 @@
+
+```markdown
+# User Management Dashboard
+
+A responsive and interactive **User Management Dashboard** built with **React.js** and **TypeScript**, using **Tailwind CSS** for styling. This dashboard allows viewing, editing, and managing user information efficiently.
+
+---
+
+## Features
+
+- **User List**: Display all users in a card-based layout.
+- **Edit Users**: Edit user details using a modal form.
+- **Delete Confirmation**: Confirmation modal before deleting a user.
+- **Error Handling**: Custom error boundary to handle unexpected errors.
+- **Skeleton Loading**: Shows skeleton cards while fetching user data.
+- **Custom Hooks**: `useUsers` hook for fetching and managing user data.
+- **Services Layer**: `userService.ts` handles API calls.
+
+---
+
+## Project Structure
+
+```
+
+project/
+├── dist/                     # Compiled production files
+├── node\_modules/             # Project dependencies
+├── src/
+│   ├── components/           # React components
+│   │   ├── ConfirmationModal.tsx
+│   │   ├── EditUserModal.tsx
+│   │   ├── ErrorBoundary.tsx
+│   │   ├── SkeletonCard.tsx
+│   │   ├── UserCard.tsx
+│   │   └── UserDashboard.tsx
+│   ├── hooks/                # Custom React hooks
+│   │   └── useUsers.ts
+│   ├── services/             # API service calls
+│   │   └── userService.ts
+│   ├── types/                # TypeScript types
+│   │   └── user.ts
+│   ├── App.tsx               # Main App component
+│   ├── main.tsx              # Entry point
+│   ├── index.css             # Global CSS (Tailwind)
+│   └── setupTests.ts         # Testing setup
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+└── README.md
+
+````
+
+
+
+## Technologies Used
+
+- **React.js** – Frontend library
+- **TypeScript** – Type safety
+- **Tailwind CSS** – Styling
+- **Vite** – Build tool
+- **Vitest** – Testing framework
+
+---
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Hari190726/Modern-Responsive-Dashboard-UI.git
+````
+
+2. Navigate to the project directory:
+
+```bash
+cd Modern-Responsive-Dashboard-UI
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## Usage
+
+* Open the app in your browser at `http://localhost:5173/`.
+* View the user list and interact with the cards.
+* Click **Edit** to update user details.
+* Click **Delete** to remove a user (with confirmation modal).
+
+---
+
+## Testing
+
+* Run tests using:
+
+```bash
+npm run test
+```
+
+---
+
+## Contributing
+
+1. Fork the repository.
+2. Create your feature branch (`git checkout -b feature/YourFeature`).
+3. Commit your changes (`git commit -m 'Add Your Feature'`).
+4. Push to the branch (`git push origin feature/YourFeature`).
+5. Open a Pull Request.
+
+---
+
+## License
+
+This project is licensed under the MIT License.
+
+---
+
+## Author
+
+**Hari Prakash**
+Email: [hp138644@gmail.com](mailto:hp138644@gmail.com)
+GitHub: [https://github.com/Hari190726](https://github.com/Hari190726)
+
+```
+
+---
+
